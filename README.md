@@ -1,37 +1,27 @@
-# CCA · AI Native Design 上下文仓
+# CCA：每个人都知道接下来做什么
 
-**主项目：AI Native Design 的 Skill 设计、战队应用、Bug 迭代和知识库建设。**
+**这是新版合成实验仓。** 任务、角色、会议片段引用均为虚构，不是公司真实安排。
 
-> 当前处于 2026-11-24 第一次归类整理的审核版本；目录调整不自动批准卡片。**Main 是经正式确认可执行的知识区，GitHub main 分支不是 Main 知识区。**
+## 先选与你相同的角色
 
-## 一眼看入口
+- [负责人：哪些事需要我决定](roles/owner.md)
+- [交互同学：先验证哪个流程](roles/ux.md)
+- [视觉同学：哪些页面需要核对](roles/ui.md)
+- [素材同学：这次只需改什么](roles/asset.md)
+- [研发同学：先复现什么问题](roles/engineer.md)
 
-1. **[先看主仓：AI Native Design](projects/ai-native-design/README.md)**：四条核心工作线，按中文关键词和状态阅读。
-2. **[当前已确认 Main](projects/ai-native-design/Main/README.md)**：仅有项目负责人明确确认的“仓库范围”和“旁支边界”两项；其它会议讨论未擅自批准。
-3. **[旁支：其他产品与运营](related-projects/README.md)**：内容送审、调研、案例复盘及其它事务；不污染 Skill 主线。
-4. **[证据：会议来源索引](sources/meetings/README.md)**：原会议提炼索引，只用于追溯，不是正式决策。
+每张卡先说为什么、下一步做什么，再展开原话和确认依据。显示“讨论中”或“待确认”的事项不能当作已批准决定。
 
-## 主线按场景拆成四个议题
+## 这版怎么试
 
-- [Skill 设计](projects/ai-native-design/skill-design/README.md)：UX/UI Skill 流程、交互策略、交接与质量门禁。
-- [战队应用 Skill](projects/ai-native-design/squad-application/README.md)：需求输入、实际项目试用、成果对比、验收与复用。
-- [Skill Bug 优化](projects/ai-native-design/skill-bugs/README.md)：UI 首稿偏差、模型跳步、问题复现、修复与复测。
-- [Skill 知识库](projects/ai-native-design/skill-knowledge/README.md)：共享规范、组件、案例、修正模板、项目知识继承。
+[三轮实验报告](实验报告.md)记录正常交接、重复与冲突、声音确认边界的自动检查。[机器可读结果](experiment-results.json)可供回归核对。
 
-## 知识状态（不是重要性评分）
+[使用说明](使用说明.md)介绍本机卡片界面、火眼写入边界、录音试听和版本命名。
 
-- **Candidate**：记录到的有来源信息，但还没变成可执行共识。
-- **Exploration**：正在探索或试验的解决方案。
-- **Pending**：待核实、意见冲突、需要责任人确认。
-- **Main**：负责人有权确认且现行生效的信息。
-- **Archive**：被正式替代、驳回、撤销的历史；本轮**没有足够证据**把旧卡标成已废弃。
+## 版本与边界
 
-## 使用与写入
+版本显示名：**CCA · 2026年12月3日 · 协作闭环试用版**。底层仍保留 Git 提交编号用于核对，日常无需记忆。
 
-- [CCA-SCOPE.md](CCA-SCOPE.md)：仓库收录范围与跨项目去向。
-- [AGENTS.md](AGENTS.md)：接手、分流和审批规则。
-- [卡片模板](templates/context-card.md)：稳定 ID + 1—2 个文件名关键词，卡片内注明项目、来源、状态和证据。
-- [迭代日志](docs/cca-iterations.md)：每次主干范围/分类变动记录。
-- [试点需求](docs/cca-requirements.md)：技术与治理需求，不等同于目前已完成能力。
+本仓为公开仓库，不保存真实录音、声纹特征、员工身份映射、内部会议或凭据。角色入口只是推荐分类，不能隐藏公开文件。Git main 分支不等于每张卡都进入已确认知识区。
 
-**本仓是公开仓库**，仅纳入获准公开的提炼内容；原始转写、个人身份映射、保密内容及内部链接不得直接上传。
+旧目录按仓库所有者授权被新提交替换；历史仍可通过 Git 追溯，没有强推清除历史。

@@ -1,0 +1,212 @@
+{
+  "synthetic": true,
+  "cards": [
+    {
+      "id": 4,
+      "slot": "approval",
+      "content": "建议取消上线前的人工复核；尚未批准。",
+      "zone": "Pending",
+      "lifecycle": "active",
+      "base": null,
+      "version": 0,
+      "tier": "L3",
+      "author": "designer",
+      "trace": "meeting/demo-rule",
+      "project": "demo",
+      "topic": "design",
+      "task": null,
+      "type": "constraint",
+      "owner": "designer",
+      "required": [
+        "director",
+        "control"
+      ],
+      "sensitivity": "synthetic",
+      "allowed_users": [
+        "control",
+        "designer",
+        "dev",
+        "director"
+      ],
+      "previous": null,
+      "evidence": [
+        {
+          "unit": 4,
+          "channel": "meeting",
+          "event": "demo-rule",
+          "anchor": "mock://meeting/design#t=40,48",
+          "author": "designer",
+          "stamp": "2026-12-03T00:00:00+08:00",
+          "digest": "5fbba05180feef41ab8b15a3cf83236a20324ec59801e90c0e2bb97926588229"
+        }
+      ],
+      "signatures": [],
+      "unit": 4,
+      "title": "上线前还要不要人工复核",
+      "why": "这会改变现行把关方式，需要有权的人决定。",
+      "next_step": "负责人先核对风险与审批归口，批准前保留现行复核。",
+      "roles": [
+        "owner",
+        "skill_engineer"
+      ],
+      "display_version": "讨论草稿",
+      "status_label": "等负责人确认",
+      "delivery": "not_requested"
+    },
+    {
+      "id": 3,
+      "slot": "open-question",
+      "content": "图片局部修改能否保留其余区域？还需要验证。",
+      "zone": "Candidate",
+      "lifecycle": "active",
+      "base": null,
+      "version": 0,
+      "tier": null,
+      "author": "designer",
+      "trace": "meeting/demo-asset",
+      "project": "demo",
+      "topic": "design",
+      "task": "screen",
+      "type": "question",
+      "owner": "designer",
+      "required": [],
+      "sensitivity": "synthetic",
+      "allowed_users": [
+        "control",
+        "designer",
+        "dev",
+        "director"
+      ],
+      "previous": null,
+      "evidence": [
+        {
+          "unit": 3,
+          "channel": "meeting",
+          "event": "demo-asset",
+          "anchor": "mock://meeting/design#t=30,38",
+          "author": "designer",
+          "stamp": "2026-12-03T00:00:00+08:00",
+          "digest": "1faf64a0da0c879a503d0df036d08cabbbcd257efbce073f622ec61f2f014ba6"
+        }
+      ],
+      "signatures": [],
+      "unit": 3,
+      "title": "只改图片一角，其他地方能保持不变吗",
+      "why": "整张重画会增加重复检查。",
+      "next_step": "素材同学选一张合成图片，只修改指定区域。",
+      "roles": [
+        "asset_designer"
+      ],
+      "display_version": "讨论草稿",
+      "status_label": "待核实",
+      "delivery": "not_requested"
+    },
+    {
+      "id": 2,
+      "slot": "api-limit",
+      "content": "按钮颜色偏离项目规范，尚未找到原因。",
+      "zone": "Pending",
+      "lifecycle": "active",
+      "base": null,
+      "version": 0,
+      "tier": "L2",
+      "author": "designer",
+      "trace": "meeting/demo-ui",
+      "project": "demo",
+      "topic": "design",
+      "task": "screen",
+      "type": "risk",
+      "owner": "designer",
+      "required": [
+        "designer"
+      ],
+      "sensitivity": "synthetic",
+      "allowed_users": [
+        "control",
+        "designer",
+        "dev",
+        "director"
+      ],
+      "previous": null,
+      "evidence": [
+        {
+          "unit": 2,
+          "channel": "meeting",
+          "event": "demo-ui",
+          "anchor": "mock://meeting/design#t=20,28",
+          "author": "designer",
+          "stamp": "2026-12-03T00:00:00+08:00",
+          "digest": "c17a2f48e046a1be398a8d427c4f75865ab7d6f01a53f72cd07c800dd91e61aa"
+        }
+      ],
+      "signatures": [],
+      "unit": 2,
+      "title": "按钮颜色不对，先找出原因",
+      "why": "同一个按钮出现了两种颜色，影响页面一致性。",
+      "next_step": "视觉同学标出差异，研发同学按相同步骤复现。",
+      "roles": [
+        "skill_engineer",
+        "ui_designer"
+      ],
+      "display_version": "讨论草稿",
+      "status_label": "等负责人确认",
+      "delivery": "not_requested"
+    },
+    {
+      "id": 1,
+      "slot": "layout",
+      "content": "建议先选一个页面比较新旧做法；结果出来前不推广。",
+      "zone": "Main",
+      "lifecycle": "active",
+      "base": null,
+      "version": 1,
+      "tier": "L2",
+      "author": "designer",
+      "trace": "meeting/demo-layout",
+      "project": "demo",
+      "topic": "design",
+      "task": "screen",
+      "type": "proposal",
+      "owner": "designer",
+      "required": [
+        "designer"
+      ],
+      "sensitivity": "synthetic",
+      "allowed_users": [
+        "control",
+        "designer",
+        "dev",
+        "director"
+      ],
+      "previous": null,
+      "evidence": [
+        {
+          "unit": 1,
+          "channel": "meeting",
+          "event": "demo-layout",
+          "anchor": "mock://meeting/design#t=10,18",
+          "author": "designer",
+          "stamp": "2026-12-03T00:00:00+08:00",
+          "digest": "c7b3b9b1ff7e5dd6e9761ca8e8203c743d7a1aa0fcc4bf57ef39ee4ce339412a"
+        }
+      ],
+      "signatures": [
+        {
+          "unit": 1,
+          "actor": "designer",
+          "reason": "合成演练：同意先做一个页面验证"
+        }
+      ],
+      "unit": 1,
+      "title": "先试一个页面，再决定要不要推广",
+      "why": "还不知道新做法能否减少返工。",
+      "next_step": "交互同学做一次对比，记录人工修改次数。",
+      "roles": [
+        "ux_designer"
+      ],
+      "display_version": "第1版",
+      "status_label": "已确认，可以据此推进",
+      "delivery": "sent"
+    }
+  ]
+}
