@@ -1,0 +1,93 @@
+{
+  "synthetic": true,
+  "rounds": 3,
+  "checks": [
+    {
+      "scenario": "角色过滤：素材同学只看到图片任务",
+      "result": "passed"
+    },
+    {
+      "scenario": "候选不能当作正式决定",
+      "result": "passed"
+    },
+    {
+      "scenario": "确认后合流且产生相关通知",
+      "result": "passed"
+    },
+    {
+      "scenario": "重复触发通知不重复发送",
+      "result": "passed"
+    },
+    {
+      "scenario": "已发送不能冒充已加载",
+      "result": "passed"
+    },
+    {
+      "scenario": "重启后保留加载回执",
+      "result": "passed"
+    },
+    {
+      "scenario": "旧页面不能覆盖新意见",
+      "result": "passed"
+    },
+    {
+      "scenario": "自报身份不能越权批准",
+      "result": "passed"
+    },
+    {
+      "scenario": "修改意见自动撤销旧确认",
+      "result": "passed"
+    },
+    {
+      "scenario": "卡片可读结构：上线前还要不要人工复核",
+      "result": "passed"
+    },
+    {
+      "scenario": "卡片可读结构：只改图片一角，其他地方能保持不变吗",
+      "result": "passed"
+    },
+    {
+      "scenario": "卡片可读结构：按钮颜色不对，先找出原因",
+      "result": "passed"
+    },
+    {
+      "scenario": "卡片可读结构：先试一个页面，再决定要不要推广",
+      "result": "passed"
+    },
+    {
+      "scenario": "短片段不会要求猜姓名",
+      "result": "passed"
+    },
+    {
+      "scenario": "重叠发言不作为声纹样本",
+      "result": "passed"
+    },
+    {
+      "scenario": "新人的声音保留待确认",
+      "result": "passed"
+    },
+    {
+      "scenario": "未校准声纹不能直接自动定人",
+      "result": "passed"
+    },
+    {
+      "scenario": "声纹不授予任何审批权限",
+      "result": "passed"
+    },
+    {
+      "scenario": "撤销后不再用旧声纹",
+      "result": "passed"
+    },
+    {
+      "scenario": "提炼保留未决定与原话",
+      "result": "passed"
+    }
+  ],
+  "not_verified": [
+    "真实音频识别准确率",
+    "真人小白可读性评测",
+    "企业身份及权限集成",
+    "TT生产推送",
+    "其他成员Codex实际加载"
+  ]
+}
